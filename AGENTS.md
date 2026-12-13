@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository contains a single userscript, `open-oldest-wayback.user.js`, that opens
+This repository contains a single userscript, `wayback-auto-open.user.js`, that opens
 the oldest available `200 OK` Wayback Machine snapshot for the current page.
 
 Keep changes small and focused. Prefer direct, browser-compatible JavaScript over adding
@@ -16,7 +16,7 @@ build tooling or runtime dependencies.
 ## Coding Style
 
 - Use plain JavaScript that can run directly as a userscript.
-- Preserve the userscript metadata block at the top of `open-oldest-wayback.user.js`.
+- Preserve the userscript metadata block at the top of `wayback-auto-open.user.js`.
 - Use 2-space indentation and keep lines at or below 100 characters.
 - Prefer `const` and `let`; do not use `var`.
 - Keep user-facing messages clear and short.

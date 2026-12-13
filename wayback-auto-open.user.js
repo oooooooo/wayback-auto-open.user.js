@@ -1,13 +1,13 @@
 // ==UserScript==
-// @name         Open Oldest Wayback
-// @namespace    https://github.com/oooooooo/open-oldest-wayback
+// @name         Wayback Auto Open
+// @namespace    https://github.com/oooooooo/wayback-auto-open.user.js
 // @version      0.2.0
 // @description  Open the oldest available Wayback Machine snapshot for the current page.
 // @match        *://*/*
 // @grant        GM_xmlhttpRequest
 // @connect      web.archive.org
-// @updateURL    https://github.com/oooooooo/open-oldest-wayback/raw/main/open-oldest-wayback.user.js
-// @downloadURL  https://github.com/oooooooo/open-oldest-wayback/raw/main/open-oldest-wayback.user.js
+// @updateURL    https://github.com/oooooooo/wayback-auto-open.user.js/raw/main/wayback-auto-open.user.js
+// @downloadURL  https://github.com/oooooooo/wayback-auto-open.user.js/raw/main/wayback-auto-open.user.js
 // @run-at       document-idle
 // ==/UserScript==
 
@@ -22,7 +22,7 @@
 
   const CDX_API_URL = "https://web.archive.org/cdx";
   const WAYBACK_URL = "https://web.archive.org/web";
-  const STATUS_ID = "open-oldest-wayback-status";
+  const STATUS_ID = "wayback-auto-open-status";
 
   let statusTimerId = 0;
 
@@ -158,7 +158,7 @@
   }
 
   function handleError(error) {
-    console.error("[Open Oldest Wayback]", error);
+    console.error("[Wayback Auto Open]", error);
     showStatus(error.message, { durationMs: 4000, isError: true });
   }
 

@@ -1,5 +1,5 @@
 {
-  "name": "open-oldest-wayback",
+  "name": "wayback-auto-open",
   "version": "0.1.0",
   "private": true,
   "type": "module",

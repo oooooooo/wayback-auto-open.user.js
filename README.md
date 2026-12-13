@@ -1,7 +1,7 @@
-# Open Oldest Wayback
+# Wayback Auto Open
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Install](https://img.shields.io/badge/Install-userscript-brightgreen)](https://github.com/oooooooo/open-oldest-wayback/raw/main/open-oldest-wayback.user.js)
+[![Install](https://img.shields.io/badge/Install-userscript-brightgreen)](https://github.com/oooooooo/wayback-auto-open.user.js/raw/main/wayback-auto-open.user.js)
 
 Open the oldest available Wayback Machine snapshot for the page you are currently viewing.
 
@@ -15,7 +15,7 @@ Open the oldest available Wayback Machine snapshot for the page you are currentl
 ## Installation
 
 1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. [Click here to install](https://github.com/oooooooo/open-oldest-wayback/raw/main/open-oldest-wayback.user.js).
+2. [Click here to install](https://github.com/oooooooo/wayback-auto-open.user.js/raw/main/wayback-auto-open.user.js).
 
 ## Usage
 
